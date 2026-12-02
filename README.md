@@ -1,8 +1,10 @@
 <div align="center">
 
-# Kerolos Gad
+<a href="https://www.kerolosxgad.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=0E75B6&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Kerolos+Gad+%F0%9F%91%8B;Senior+Software+Engineer;Backend+%E2%80%A2+Cloud+%E2%80%A2+Security" alt="Kerolos Gad" />
+</a>
 
-Senior Software Engineer | Backend, Cloud & Security
+**Senior Software Engineer** building secure, scalable backends and the cloud infrastructure that runs them.
 
 [![Website](https://img.shields.io/badge/kerolosxgad.com-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.kerolosxgad.com)
 [![Writing](https://img.shields.io/badge/Writing-1a1a1a?style=for-the-badge&logo=readme&logoColor=white)](https://www.kerolosxgad.com/writing)
@@ -11,58 +13,60 @@ Senior Software Engineer | Backend, Cloud & Security
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/kerolosxgad)
 [![Email](https://img.shields.io/badge/contact@kerolosxgad.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kerolosxgad.com)
 
+![Profile views](https://komarev.com/ghpvc/?username=kerolosxgad&style=flat-square&color=0e75b6&label=Profile+views)
+
 </div>
+
+---
+
+### 🧭 About
+
+- 🛠️ **Backend:** APIs, services, and data layers that stay fast under load
+- ☁️ **Cloud & DevOps:** containers, IaC, CI/CD, and observability on AWS
+- 🔐 **Security:** secure-by-default design, hardening, and audits
+- ✍️ **Writing:** notes on engineering at [kerolosxgad.com/writing](https://www.kerolosxgad.com/writing)
+- 💬 **Need help?** Reach out through [kerolosxgad.com](https://www.kerolosxgad.com)
+
+---
+
+### ⚡ Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,py,php,bash&perline=10" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,laravel,django&perline=10" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&perline=10" alt="Databases" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" alt="SQL Server" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,nginx,jenkins,grafana,linux&perline=10" alt="Cloud and DevOps" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,svelte,tailwind,bootstrap&perline=10" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=electron,firebase,figma,postman,git&perline=10" alt="Tools" /></td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
 
-### Stack
+### 🤝 Let's work together
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="nodejs" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="38" height="38" alt="express" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" height="38" alt="typescript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" height="38" alt="javascript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="38" height="38" alt="php" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="38" height="38" alt="laravel" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="38" height="38" alt="django" />
-
-<br/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="postgresql" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="38" height="38" alt="mysql" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="38" height="38" alt="mssql" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="mongodb" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="38" height="38" alt="redis" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="38" height="38" alt="sqlite" />
-
-<br/>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="38" height="38" alt="aws" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" height="38" alt="docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="38" height="38" alt="kubernetes" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="38" height="38" alt="terraform" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="38" height="38" alt="nginx" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" width="38" height="38" alt="jenkins" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="38" height="38" alt="grafana" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" height="38" alt="linux" />
-
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" alt="react" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="38" height="38" alt="nextjs" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="38" height="38" alt="vuejs" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" width="38" height="38" alt="nuxtjs" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" width="38" height="38" alt="svelte" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="tailwind" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="38" height="38" alt="bootstrap" />
-
-<br/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" width="38" height="38" alt="electron" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="38" height="38" alt="firebase" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="38" height="38" alt="figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="38" height="38" alt="postman" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="38" height="38" alt="bash" />
+Got a backend, cloud, or security problem? Visit **[kerolosxgad.com](https://www.kerolosxgad.com)** or email **[contact@kerolosxgad.com](mailto:contact@kerolosxgad.com)**.
 
 </div>
