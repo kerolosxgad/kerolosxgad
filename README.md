@@ -10,7 +10,6 @@
 [![Writing](https://img.shields.io/badge/Writing-1a1a1a?style=for-the-badge&logo=readme&logoColor=white)](https://www.kerolosxgad.com/writing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kerolosxgad)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/kerolosxgad)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/kerolosxgad)
 [![Email](https://img.shields.io/badge/contact@kerolosxgad.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kerolosxgad.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=kerolosxgad&style=flat-square&color=0e75b6&label=Profile+views)
