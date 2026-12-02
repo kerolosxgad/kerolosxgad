@@ -12,8 +12,6 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/kerolosxgad)
 [![Email](https://img.shields.io/badge/contact@kerolosxgad.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kerolosxgad.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=kerolosxgad&style=flat-square&color=0e75b6&label=Profile+views)
-
 </div>
 
 ---
