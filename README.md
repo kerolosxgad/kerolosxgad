@@ -54,9 +54,29 @@
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=electron,firebase,figma,postman,git&perline=10" alt="Tools" /></td>
+    <td><img src="https://skillicons.dev/icons?i=vscode,git,postman,figma,firebase&perline=10" alt="Tools" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/Claude_Code-1a1a1a?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
+    </td>
   </tr>
 </table>
+
+---
+
+### 🤖 How I Work with AI
+
+I use AI to move faster. The architecture, the decisions, and the final review stay with me.
+
+- 🧠 **Design:** I pressure-test architecture, trade-offs, and failure modes with Claude before writing code
+- ⚙️ **Build:** I scope the task and set the constraints, then Claude Code handles scaffolding, refactors, and repetitive changes
+- 🧪 **Test:** I use it to surface edge cases and draft tests, then check that they cover real behavior
+- 🔍 **Review:** I get a second pass on diffs for bugs and security gaps, and read every line before it ships
+- 🐛 **Debug:** I trace logs and stack traces to narrow down root causes, then verify the fix myself
+- 🔐 **Guardrails:** no secrets in prompts, least-privilege access, and no unreviewed code in production
 
 ---
 
